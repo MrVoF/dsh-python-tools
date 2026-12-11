@@ -1,0 +1,18 @@
+# dsh-python-tools bundle layer: inserts the plugin row.
+- insert:
+    - id: dsh-python-tools
+      name: dsh-python-tools
+      config:
+        pythonPath: python
+        httpTimeoutSec: 30
+        httpMaxBodyBytes: 1048576
+        testTimeoutSec: 600
+        allowProcessKill: true
+        gitPath: git
+        allowGitWrite: true
+        allowDbWrites: false
+        ciGitHubTokenEnv: GITHUB_TOKEN
+        ciGitLabTokenEnv: GITLAB_TOKEN
+        ciGitLabBaseUrl: https://gitlab.com/api/v4
+        ffprobePath: ffprobe
+        ytDlpPath: yt-dlp
