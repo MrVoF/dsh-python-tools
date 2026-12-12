@@ -4,6 +4,7 @@
       name: dsh-python-tools
       config:
         pythonPath: python
+        playwrightChannel: auto
         httpTimeoutSec: 30
         httpMaxBodyBytes: 1048576
         testTimeoutSec: 600

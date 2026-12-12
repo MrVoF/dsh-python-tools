@@ -1,7 +1,7 @@
 {
   "name": "dsh-python-tools",
-  "version": "0.3.1",
-  "description": "DSH plugin: Python-backed HTTP, archives, system monitoring, tests and coverage, git, SQL databases, .env, code navigation, images, dependency audit, CI status and video metadata.",
+  "version": "0.4.0",
+  "description": "DSH plugin: Python-backed HTTP, archives, system monitoring, tests and coverage, git, SQL databases, .env, code navigation, images, dependency audit, CI status, video metadata and Playwright browser automation.",
   "keywords": [
     "dsh-plugin"
   ],
