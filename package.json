@@ -1,6 +1,6 @@
 {
   "name": "dsh-python-tools",
-  "version": "0.4.0",
+  "version": "0.5.1",
   "description": "DSH plugin: Python-backed HTTP, archives, system monitoring, tests and coverage, git, SQL databases, .env, code navigation, images, dependency audit, CI status, video metadata and Playwright browser automation.",
   "keywords": [
     "dsh-plugin"
@@ -38,6 +38,7 @@
     }
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=18.0.0",
+    "dsh": "^0.3.0-rc.1"
   }
 }
